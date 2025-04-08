@@ -1,0 +1,25 @@
+{
+  "name": "react-hrnet-table",
+  "version": "1.0.9",
+  "description": "A React table component for HRnet that replaces the legacy jQuery DataTables plugin.",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "babel index.js --out-file dist/index.js"
+  },
+  "author": "Said Mohamed",
+  "license": "ISC",
+  "dependencies": {
+    "react-data-table-component": "^7.7.0"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.27.0",
+    "@babel/core": "^7.26.10",
+    "@babel/preset-env": "^7.26.9",
+    "@babel/preset-react": "^7.26.3"
+  },
+  "peerDependencies": {
+    "react": "^17.0.0 || ^18.0.0",
+    "react-dom": "^17.0.0 || ^18.0.0"
+  }
+}
