@@ -1,4 +1,8 @@
+# Ignore node_modules
 node_modules/
+
+# Ignore build files
 dist/
-.log
-.env
+
+# Ignore log files
+*.log
